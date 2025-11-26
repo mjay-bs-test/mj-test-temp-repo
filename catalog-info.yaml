@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-service-mj
+  description: test of external templates
+  annotations:
+    github.com/project-slug: mjay-bs-test/mj-test-temp-repo
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/kubrix
